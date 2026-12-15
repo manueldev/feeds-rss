@@ -6,9 +6,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <item>
-      <title>Kolter - Pass Me the Salsa</title>
-      <link>https://www.google.com/search?q=Kolter%20Pass%20Me%20the%20Salsa</link>
-      <guid isPermaLink="false">Kolter - Pass Me the Salsa</guid>
+      <title>HUGEL, French Montana, David Guetta &amp; Aidan Martin - Shine</title>
+      <link>https://www.google.com/search?q=HUGEL%2C%20French%20Montana%2C%20David%20Guetta%20%26%20Aidan%20Martin%20Shine</link>
+      <guid isPermaLink="false">HUGEL, French Montana, David Guetta &amp; Aidan Martin - Shine</guid>
+    </item>
+    <item>
+      <title>The Sponges, Mood Swing &amp; Chevy Bass - We Badd</title>
+      <link>https://www.google.com/search?q=The%20Sponges%2C%20Mood%20Swing%20%26%20Chevy%20Bass%20We%20Badd</link>
+      <guid isPermaLink="false">The Sponges, Mood Swing &amp; Chevy Bass - We Badd</guid>
     </item>
     <item>
       <title>Alesso &amp; Shreya Ghoshal - Jiyara</title>
@@ -16,14 +21,14 @@
       <guid isPermaLink="false">Alesso &amp; Shreya Ghoshal - Jiyara</guid>
     </item>
     <item>
+      <title>Justice &amp; Djo - The Night's Coming</title>
+      <link>https://www.google.com/search?q=Justice%20%26%20Djo%20The%20Night%27s%20Coming</link>
+      <guid isPermaLink="false">Justice &amp; Djo - The Night's Coming</guid>
+    </item>
+    <item>
       <title>DJ Hazey - He Wanna Pay Full Price</title>
       <link>https://www.google.com/search?q=DJ%20Hazey%20He%20Wanna%20Pay%20Full%20Price</link>
       <guid isPermaLink="false">DJ Hazey - He Wanna Pay Full Price</guid>
-    </item>
-    <item>
-      <title>The Martinez Brothers &amp; Baby Keem - Midnight Drill</title>
-      <link>https://www.google.com/search?q=The%20Martinez%20Brothers%20%26%20Baby%20Keem%20Midnight%20Drill</link>
-      <guid isPermaLink="false">The Martinez Brothers &amp; Baby Keem - Midnight Drill</guid>
     </item>
     <item>
       <title>Fcukers - lucky2</title>
@@ -31,9 +36,14 @@
       <guid isPermaLink="false">Fcukers - lucky2</guid>
     </item>
     <item>
-      <title>LOUDWERX, Magic &amp; Bird &amp; Andy Mineo - Bass Go Boom</title>
-      <link>https://www.google.com/search?q=LOUDWERX%2C%20Magic%20%26%20Bird%20%26%20Andy%20Mineo%20Bass%20Go%20Boom</link>
-      <guid isPermaLink="false">LOUDWERX, Magic &amp; Bird &amp; Andy Mineo - Bass Go Boom</guid>
+      <title>CAVALLI &amp; KVISION - Zafira</title>
+      <link>https://www.google.com/search?q=CAVALLI%20%26%20KVISION%20Zafira</link>
+      <guid isPermaLink="false">CAVALLI &amp; KVISION - Zafira</guid>
+    </item>
+    <item>
+      <title>Diplo &amp; Wiz Khalifa - Know U Don't</title>
+      <link>https://www.google.com/search?q=Diplo%20%26%20Wiz%20Khalifa%20Know%20U%20Don%27t</link>
+      <guid isPermaLink="false">Diplo &amp; Wiz Khalifa - Know U Don't</guid>
     </item>
     <item>
       <title>Jackie Hollander - fine lil shiii</title>
@@ -41,9 +51,9 @@
       <guid isPermaLink="false">Jackie Hollander - fine lil shiii</guid>
     </item>
     <item>
-      <title>Tom Enzy - The Otherside</title>
-      <link>https://www.google.com/search?q=Tom%20Enzy%20The%20Otherside</link>
-      <guid isPermaLink="false">Tom Enzy - The Otherside</guid>
+      <title>LOUDWERX, Magic &amp; Bird &amp; Andy Mineo - Bass Go Boom</title>
+      <link>https://www.google.com/search?q=LOUDWERX%2C%20Magic%20%26%20Bird%20%26%20Andy%20Mineo%20Bass%20Go%20Boom</link>
+      <guid isPermaLink="false">LOUDWERX, Magic &amp; Bird &amp; Andy Mineo - Bass Go Boom</guid>
     </item>
     <item>
       <title>HUGEL, Imael Angel &amp; Ultra Naté - Movin’ To The Sun</title>
@@ -56,24 +66,14 @@
       <guid isPermaLink="false">Matroda &amp; Alex Mills - Take Me Up</guid>
     </item>
     <item>
-      <title>HUGEL, A Boogie wit da Hoodie &amp; Gatano - Faded</title>
-      <link>https://www.google.com/search?q=HUGEL%2C%20A%20Boogie%20wit%20da%20Hoodie%20%26%20Gatano%20Faded</link>
-      <guid isPermaLink="false">HUGEL, A Boogie wit da Hoodie &amp; Gatano - Faded</guid>
-    </item>
-    <item>
-      <title>Diplo &amp; Wiz Khalifa - Know U Don't</title>
-      <link>https://www.google.com/search?q=Diplo%20%26%20Wiz%20Khalifa%20Know%20U%20Don%27t</link>
-      <guid isPermaLink="false">Diplo &amp; Wiz Khalifa - Know U Don't</guid>
-    </item>
-    <item>
-      <title>CAVALLI &amp; KVISION - Zafira</title>
-      <link>https://www.google.com/search?q=CAVALLI%20%26%20KVISION%20Zafira</link>
-      <guid isPermaLink="false">CAVALLI &amp; KVISION - Zafira</guid>
-    </item>
-    <item>
       <title>DJ Sliink - Football Anthem (4x4)</title>
       <link>https://www.google.com/search?q=DJ%20Sliink%20Football%20Anthem%20%284x4%29</link>
       <guid isPermaLink="false">DJ Sliink - Football Anthem (4x4)</guid>
+    </item>
+    <item>
+      <title>HUGEL, A Boogie wit da Hoodie &amp; Gatano - Faded</title>
+      <link>https://www.google.com/search?q=HUGEL%2C%20A%20Boogie%20wit%20da%20Hoodie%20%26%20Gatano%20Faded</link>
+      <guid isPermaLink="false">HUGEL, A Boogie wit da Hoodie &amp; Gatano - Faded</guid>
     </item>
     <item>
       <title>HUGEL, SEGA ofc - Let Me Drive</title>
